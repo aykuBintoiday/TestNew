@@ -1,0 +1,16 @@
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\controller\HocVienController.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\dto\HocVienForm.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\model\HoanThanhKhoaHoc.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\model\HoanThanhKhoaHocID.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\model\HocVien.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\model\KhoaHoc.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\model\LinhVuc.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\model\ViecLam.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\model\ViecLamID.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\repository\HoanthanhkhoahocRepository.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\repository\HocvienRepository.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\repository\KhoahocRepository.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\repository\LinhvucRepository.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\repository\VieclamRepository.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\service\HocVienService.java
+D:\Nam_2_Ki_2\quanlihocvien-mvc\src\main\java\com\example\quanlihocvien\service\HocVienServiceImpl.java

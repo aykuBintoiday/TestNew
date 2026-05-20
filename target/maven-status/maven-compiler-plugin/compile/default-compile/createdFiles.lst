@@ -1,0 +1,16 @@
+com\example\quanlihocvien\controller\HocVienController.class
+com\example\quanlihocvien\model\LinhVuc.class
+com\example\quanlihocvien\dto\HocVienForm.class
+com\example\quanlihocvien\repository\HocvienRepository.class
+com\example\quanlihocvien\repository\LinhvucRepository.class
+com\example\quanlihocvien\service\HocVienServiceImpl.class
+com\example\quanlihocvien\repository\VieclamRepository.class
+com\example\quanlihocvien\model\HoanThanhKhoaHoc.class
+com\example\quanlihocvien\model\HoanThanhKhoaHocID.class
+com\example\quanlihocvien\repository\KhoahocRepository.class
+com\example\quanlihocvien\model\ViecLamID.class
+com\example\quanlihocvien\model\KhoaHoc.class
+com\example\quanlihocvien\repository\HoanthanhkhoahocRepository.class
+com\example\quanlihocvien\service\HocVienService.class
+com\example\quanlihocvien\model\ViecLam.class
+com\example\quanlihocvien\model\HocVien.class
